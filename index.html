@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juegos Mentales Diarios</title>
+<meta name="description" content="Cinco retos mentales nuevos cada día: lógica, memoria, cálculo, atención, lenguaje y estrategia.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>🧠 Juegos Mentales Diarios</h1>
+    <p id="dateLabel" class="muted"></p>
+  </div>
+  <div class="stats">
+    <span title="Racha de días completos">🔥 <strong id="streak">0</strong></span>
+    <span title="Retos de hoy">✅ <strong id="progress">0/5</strong></span>
+  </div>
+</header>
+
+<main>
+  <section id="home">
+    <p class="intro">Cinco retos nuevos cada día, elegidos de 12 juegos distintos. Completa los 5 para avanzar tu racha. La dificultad se adapta a tu desempeño.</p>
+    <div class="bar" aria-hidden="true"><div id="barFill"></div></div>
+    <div id="cards" class="cards"></div>
+    <section class="history">
+      <h2>Historial</h2>
+      <div id="historyList" class="muted">Todavía no hay días completados.</div>
+    </section>
+  </section>
+
+  <section id="play" hidden>
+    <button id="backBtn" class="ghost" type="button">← Volver</button>
+    <h2 id="gameTitle"></h2>
+    <p id="gameMeta" class="muted"></p>
+    <div id="stage" class="stage"></div>
+    <div id="result" class="result" hidden></div>
+  </section>
+</main>
+
+<footer class="muted">Tu progreso se guarda solo en este navegador (localStorage). El día cambia a medianoche, hora de São Paulo.</footer>
+<script src="app.js"></script>
+</body>
+</html>
